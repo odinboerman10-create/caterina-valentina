@@ -53,10 +53,7 @@ header.site {
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand .mark {
-  width: 42px; height: 42px; border-radius: 50%;
-  border: 1.5px solid var(--rose-bright); color: var(--rose);
-  display: grid; place-items: center; flex: none;
-  font-family: "Cormorant Garamond", serif; font-size: 19px; font-weight: 600; font-style: italic;
+  height: 52px; width: auto; flex: none; display: block;
 }
 .brand .name { font-family: "Cormorant Garamond", serif; font-size: 23px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
 .brand .sub { font-size: 10.5px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--rose); line-height: 1.4; }
@@ -120,7 +117,7 @@ nav.main details.menu .menu-list .here {
   nav.main a:not(.btn) { display: none; }
   .brand .sub { display: none; }
   .brand .name { font-size: 18px; }
-  .brand .mark { width: 36px; height: 36px; font-size: 16px; }
+  .brand .mark { height: 40px; }
   nav.main .btn { white-space: nowrap; }
   .bar { min-height: 60px; }
 }
