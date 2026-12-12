@@ -50,10 +50,10 @@ header.site {
   border-bottom: 3px solid;
   border-image: linear-gradient(90deg, var(--rose), var(--gold-bright), var(--sage), var(--rose-bright)) 1;
 }
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 100px; padding: 8px 0; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand .mark {
-  height: 52px; width: auto; flex: none; display: block;
+  height: 84px; width: auto; flex: none; display: block;
 }
 .brand .name { font-family: "Cormorant Garamond", serif; font-size: 23px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
 .brand .sub { font-size: 10.5px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--rose); line-height: 1.4; }
@@ -117,9 +117,9 @@ nav.main details.menu .menu-list .here {
   nav.main a:not(.btn) { display: none; }
   .brand .sub { display: none; }
   .brand .name { font-size: 18px; }
-  .brand .mark { height: 40px; }
+  .brand .mark { height: 64px; }
   nav.main .btn { white-space: nowrap; }
-  .bar { min-height: 60px; }
+  .bar { min-height: 80px; }
 }
 
 /* ---------- Page hero band ---------- */
